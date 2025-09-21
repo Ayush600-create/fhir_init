@@ -28,6 +28,15 @@
             </div>
             <div class="flex items-center space-x-4 text-sm">
                 <span id="patientInfo" class="text-gray-600"></span>
+
+                <!-- Clinic login in nav (opens new tab) -->
+                <a href="/clinic-login"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="text-secondary hover:text-blue-900 font-medium">
+                   🏥 Clinic login
+                </a>
+
                 <button onclick="logout()" class="text-red-600 hover:text-red-800 font-medium">
                     Logout
                 </button>
@@ -69,6 +78,16 @@
                         id="mainSearchButton">
                         🚀 Search Traditional Medicine Database
                     </button>
+                </div>
+
+                <!-- Prominent Clinic login CTA under main action (opens new tab) -->
+                <div class="text-center">
+                    <a href="/clinic-login"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center mt-2 text-sm text-secondary hover:text-blue-900 underline">
+                       🏥 Clinic login
+                    </a>
                 </div>
 
                 <div id="loadingState" class="hidden text-center py-8">
